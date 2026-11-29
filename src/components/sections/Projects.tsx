@@ -239,6 +239,7 @@ function ProjectCard({ project }: { project: Project }) {
           <Image
             src={project.image}
             alt={`${project.title} project preview`}
+            unoptimized
             fill
             sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 31vw"
             className="object-cover object-top transition-transform duration-700 ease-out group-hover:scale-105"
