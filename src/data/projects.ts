@@ -27,6 +27,31 @@ export const projectsSection = {
 
 export const projects: Project[] = [
   {
+    id: "studio_space",
+    icon: "wallet",
+    title: "Studio Space",
+    tagline: "Peer-to-Peer Creative Workspace & Production Studio Sharing Platform",
+    description:
+      "Studio Space is a secure and user-friendly platform where users can discover, explore, and book creative studios and production spaces. Studio owners can also list their own spaces and manage their bookings through a personalized dashboard.",
+    techs: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "shadcn",
+      "BetterAuth",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "JWT",
+    ],
+    tags: ["nextjs", "node.js", "express.js"],
+    live: "https://studio-space-frontend-ten.vercel.app/",
+    github: "https://github.com/Likhon-25/studio-space-client",
+    domain: "https://studio-space-frontend-ten.vercel.app/",
+    accent: "cyan",
+    image: "/images/projects/Project-3.png",
+  },
+  {
     id: "Bazar-Dor",
     icon: "wallet",
     title: "Bazar Dor (বাজার দর)",
